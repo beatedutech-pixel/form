@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Beat career test</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css"><link rel="icon" href="img/icon.svg" type="image/svg+xml">
+</head><body>
+
+<!-- start -->
+<section id="start"><div class="w"><div>
+<img class="lg" id="lg" src="img/logo-beat-white.png" alt="Beat Educations" width="112" height="40">
+<h1>What are you actually built for?</h1><p class="ld">About three minutes, mostly taps. Find out how you’re wired and which Beat course fits you best.</p>
+<div id="ribs" aria-hidden="true"></div></div>
+<form id="sf" novalidate>
+<h2>Start here</h2>
+<label>Your name<input id="f-name" autocomplete="off" maxlength="50"></label>
+<label>WhatsApp number (optional)<input id="f-phone" inputmode="tel" autocomplete="off" maxlength="20" placeholder="With country code, e.g. +91"></label>
+
+<label class="hp" aria-hidden="true">Leave this empty<input id="f-web" tabindex="-1" autocomplete="off"></label>
+<div id="err" role="alert" hidden></div>
+<div class="row"><button class="b" type="submit" id="go">Start the test</button><button class="b l" type="button" id="sample">See a sample report</button></div>
+<p class="sm s">When you finish, your name, number and result are saved for Beat counsellors so they can guide you.</p>
+
+</form></div></section>
+
+<!-- questions -->
+<section id="quiz" hidden><div id="qh"><div class="w" style="max-width:900px"><div class="row"><span id="qs"></span><span id="qt"></span></div><div id="bar" role="progressbar" aria-label="Progress" aria-valuemin="0" aria-valuemax="20"></div></div></div>
+<div id="qb" class="w"><h2 id="qq" tabindex="-1"></h2><p class="hint s" id="qn"></p><div id="qv"></div><div id="ops"></div></div>
+<div id="qf" class="w"><div class="row"><button class="b l" id="bk" type="button">Back</button><button class="b" id="nx" type="button">Next</button></div></div></section>
+
+<!-- result -->
+<section id="res" hidden><div id="tb"><div class="w"><div class="row" id="acts"></div></div><div class="w" id="msg" role="status" hidden></div></div>
+<div id="rep"></div>
+
+</section>
+
+<script src="js/jspdf.umd.min.js" defer></script>
+<script src="js/assets.js"></script>
+<script src="js/app.js"></script></body></html>
